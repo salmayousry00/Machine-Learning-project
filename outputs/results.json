@@ -1,0 +1,517 @@
+{
+  "Logistic Regression": {
+    "acc": 0.6875,
+    "cm": [
+      [
+        45,
+        0,
+        0,
+        0,
+        19
+      ],
+      [
+        3,
+        37,
+        4,
+        1,
+        19
+      ],
+      [
+        19,
+        18,
+        27,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        47,
+        17
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        64
+      ]
+    ],
+    "report": {
+      "Apple": {
+        "precision": 0.6716417910447762,
+        "recall": 0.703125,
+        "f1-score": 0.6870229007633588,
+        "support": 64.0
+      },
+      "Cucumber": {
+        "precision": 0.6727272727272727,
+        "recall": 0.578125,
+        "f1-score": 0.6218487394957983,
+        "support": 64.0
+      },
+      "Orange": {
+        "precision": 0.8709677419354839,
+        "recall": 0.421875,
+        "f1-score": 0.5684210526315789,
+        "support": 64.0
+      },
+      "Raspberry": {
+        "precision": 0.9791666666666666,
+        "recall": 0.734375,
+        "f1-score": 0.8392857142857143,
+        "support": 64.0
+      },
+      "Blackberry": {
+        "precision": 0.5378151260504201,
+        "recall": 1.0,
+        "f1-score": 0.6994535519125683,
+        "support": 64.0
+      },
+      "accuracy": 0.6875,
+      "macro avg": {
+        "precision": 0.7464637196849239,
+        "recall": 0.6875,
+        "f1-score": 0.6832063918178037,
+        "support": 320.0
+      },
+      "weighted avg": {
+        "precision": 0.7464637196849239,
+        "recall": 0.6875,
+        "f1-score": 0.6832063918178037,
+        "support": 320.0
+      }
+    },
+    "acc_train": 1.0,
+    "acc_val": 0.91875
+  },
+  "KNN": {
+    "acc": 0.73125,
+    "cm": [
+      [
+        33,
+        7,
+        12,
+        5,
+        7
+      ],
+      [
+        0,
+        59,
+        2,
+        3,
+        0
+      ],
+      [
+        19,
+        0,
+        45,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0,
+        52,
+        0
+      ],
+      [
+        0,
+        18,
+        0,
+        1,
+        45
+      ]
+    ],
+    "report": {
+      "Apple": {
+        "precision": 0.515625,
+        "recall": 0.515625,
+        "f1-score": 0.515625,
+        "support": 64.0
+      },
+      "Cucumber": {
+        "precision": 0.7023809523809523,
+        "recall": 0.921875,
+        "f1-score": 0.7972972972972973,
+        "support": 64.0
+      },
+      "Orange": {
+        "precision": 0.7627118644067796,
+        "recall": 0.703125,
+        "f1-score": 0.7317073170731707,
+        "support": 64.0
+      },
+      "Raspberry": {
+        "precision": 0.8524590163934426,
+        "recall": 0.8125,
+        "f1-score": 0.832,
+        "support": 64.0
+      },
+      "Blackberry": {
+        "precision": 0.8653846153846154,
+        "recall": 0.703125,
+        "f1-score": 0.7758620689655172,
+        "support": 64.0
+      },
+      "accuracy": 0.73125,
+      "macro avg": {
+        "precision": 0.739712289713158,
+        "recall": 0.73125,
+        "f1-score": 0.730498336667197,
+        "support": 320.0
+      },
+      "weighted avg": {
+        "precision": 0.739712289713158,
+        "recall": 0.73125,
+        "f1-score": 0.730498336667197,
+        "support": 320.0
+      }
+    },
+    "acc_train": 0.9986666666666667,
+    "acc_val": 0.6875
+  },
+  "K-Means (cluster -> label)": {
+    "acc": 0.4375,
+    "cm": [
+      [
+        0,
+        11,
+        29,
+        12,
+        12
+      ],
+      [
+        0,
+        17,
+        17,
+        21,
+        9
+      ],
+      [
+        0,
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        46,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        23,
+        0,
+        0,
+        41
+      ]
+    ],
+    "report": {
+      "Apple": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 64.0
+      },
+      "Cucumber": {
+        "precision": 0.17525773195876287,
+        "recall": 0.265625,
+        "f1-score": 0.2111801242236025,
+        "support": 64.0
+      },
+      "Orange": {
+        "precision": 0.5818181818181818,
+        "recall": 1.0,
+        "f1-score": 0.735632183908046,
+        "support": 64.0
+      },
+      "Raspberry": {
+        "precision": 0.35294117647058826,
+        "recall": 0.28125,
+        "f1-score": 0.3130434782608696,
+        "support": 64.0
+      },
+      "Blackberry": {
+        "precision": 0.6612903225806451,
+        "recall": 0.640625,
+        "f1-score": 0.6507936507936508,
+        "support": 64.0
+      },
+      "accuracy": 0.4375,
+      "macro avg": {
+        "precision": 0.3542614825656356,
+        "recall": 0.4375,
+        "f1-score": 0.38212988743723375,
+        "support": 320.0
+      },
+      "weighted avg": {
+        "precision": 0.3542614825656356,
+        "recall": 0.4375,
+        "f1-score": 0.38212988743723375,
+        "support": 320.0
+      }
+    },
+    "acc_train": 0.5466666666666666,
+    "acc_val": 0.48125
+  },
+  "Voting (LR + KNN)": {
+    "acc": 0.7625,
+    "cm": [
+      [
+        44,
+        1,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        53,
+        2,
+        3,
+        6
+      ],
+      [
+        19,
+        12,
+        33,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        56,
+        4
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        58
+      ]
+    ],
+    "report": {
+      "Apple": {
+        "precision": 0.6567164179104478,
+        "recall": 0.6875,
+        "f1-score": 0.6717557251908397,
+        "support": 64.0
+      },
+      "Cucumber": {
+        "precision": 0.7361111111111112,
+        "recall": 0.828125,
+        "f1-score": 0.7794117647058824,
+        "support": 64.0
+      },
+      "Orange": {
+        "precision": 0.9166666666666666,
+        "recall": 0.515625,
+        "f1-score": 0.66,
+        "support": 64.0
+      },
+      "Raspberry": {
+        "precision": 0.9491525423728814,
+        "recall": 0.875,
+        "f1-score": 0.9105691056910569,
+        "support": 64.0
+      },
+      "Blackberry": {
+        "precision": 0.6744186046511628,
+        "recall": 0.90625,
+        "f1-score": 0.7733333333333333,
+        "support": 64.0
+      },
+      "accuracy": 0.7625,
+      "macro avg": {
+        "precision": 0.7866130685424539,
+        "recall": 0.7625,
+        "f1-score": 0.7590139857842225,
+        "support": 320.0
+      },
+      "weighted avg": {
+        "precision": 0.7866130685424539,
+        "recall": 0.7625,
+        "f1-score": 0.7590139857842225,
+        "support": 320.0
+      }
+    },
+    "acc_train": 1.0,
+    "acc_val": 0.8375
+  },
+  "group_cv_lr": {
+    "n_splits": 2,
+    "split_unit": "variety",
+    "scores": [
+      0.7374830852503383,
+      0.6662286465177398
+    ],
+    "mean": 0.701855865884039,
+    "std": 0.035627219366299256
+  },
+  "kmeans_extra": {
+    "silhouette_train": 0.06801702827215195,
+    "silhouette_test": 0.03621620312333107,
+    "cluster_table": [
+      [
+        134,
+        70,
+        150,
+        0,
+        0
+      ],
+      [
+        128,
+        73,
+        0,
+        200,
+        0
+      ],
+      [
+        18,
+        157,
+        0,
+        100,
+        137
+      ],
+      [
+        20,
+        0,
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        163
+      ]
+    ],
+    "mapping": {
+      "0": "Orange",
+      "1": "Raspberry",
+      "2": "Cucumber",
+      "3": "Orange",
+      "4": "Blackberry"
+    },
+    "train_acc": 0.5466666666666666,
+    "val_acc": 0.48125
+  },
+  "feature_selection": {
+    "selected_feature_set": "HOG + Color + PCA",
+    "selected_data_key": "X_final",
+    "selected_use_pca": true,
+    "selected_dimension": 344,
+    "comparison": {
+      "Raw pixels + PCA": {
+        "data_key": "X_raw",
+        "use_pca": true,
+        "dimension": 136,
+        "best_C": 1.0,
+        "best_validation_accuracy": 0.90625,
+        "validation_accuracy_by_C": {
+          "0.001": 0.90625,
+          "0.01": 0.903125,
+          "0.1": 0.90625,
+          "1": 0.90625,
+          "10": 0.903125,
+          "100": 0.903125
+        }
+      },
+      "Color histogram": {
+        "data_key": "X_col",
+        "use_pca": false,
+        "dimension": 48,
+        "best_C": 0.01,
+        "best_validation_accuracy": 0.909375,
+        "validation_accuracy_by_C": {
+          "0.001": 0.875,
+          "0.01": 0.909375,
+          "0.1": 0.615625,
+          "1": 0.4875,
+          "10": 0.453125,
+          "100": 0.6
+        }
+      },
+      "HOG + PCA": {
+        "data_key": "X_hog",
+        "use_pca": true,
+        "dimension": 343,
+        "best_C": 100.0,
+        "best_validation_accuracy": 0.746875,
+        "validation_accuracy_by_C": {
+          "0.001": 0.690625,
+          "0.01": 0.715625,
+          "0.1": 0.725,
+          "1": 0.734375,
+          "10": 0.740625,
+          "100": 0.746875
+        }
+      },
+      "HOG + Color + PCA": {
+        "data_key": "X_final",
+        "use_pca": true,
+        "dimension": 344,
+        "best_C": 100.0,
+        "best_validation_accuracy": 0.91875,
+        "validation_accuracy_by_C": {
+          "0.001": 0.79375,
+          "0.01": 0.840625,
+          "0.1": 0.859375,
+          "1": 0.88125,
+          "10": 0.903125,
+          "100": 0.91875
+        }
+      }
+    }
+  },
+  "tuning": {
+    "best_C": 100.0,
+    "best_knn": [
+      11,
+      "uniform",
+      "euclidean"
+    ],
+    "knn_val_best": 0.6875,
+    "knn_val_all": {
+      "1|uniform|euclidean": 0.65625,
+      "1|uniform|manhattan": 0.490625,
+      "1|distance|euclidean": 0.65625,
+      "1|distance|manhattan": 0.490625,
+      "3|uniform|euclidean": 0.6375,
+      "3|uniform|manhattan": 0.478125,
+      "3|distance|euclidean": 0.64375,
+      "3|distance|manhattan": 0.484375,
+      "5|uniform|euclidean": 0.646875,
+      "5|uniform|manhattan": 0.4875,
+      "5|distance|euclidean": 0.65,
+      "5|distance|manhattan": 0.4875,
+      "7|uniform|euclidean": 0.675,
+      "7|uniform|manhattan": 0.478125,
+      "7|distance|euclidean": 0.675,
+      "7|distance|manhattan": 0.478125,
+      "9|uniform|euclidean": 0.66875,
+      "9|uniform|manhattan": 0.4625,
+      "9|distance|euclidean": 0.66875,
+      "9|distance|manhattan": 0.46875,
+      "11|uniform|euclidean": 0.6875,
+      "11|uniform|manhattan": 0.44375,
+      "11|distance|euclidean": 0.6875,
+      "11|distance|manhattan": 0.446875,
+      "15|uniform|euclidean": 0.678125,
+      "15|uniform|manhattan": 0.428125,
+      "15|distance|euclidean": 0.68125,
+      "15|distance|manhattan": 0.425
+    }
+  }
+}

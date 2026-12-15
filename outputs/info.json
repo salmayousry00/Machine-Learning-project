@@ -1,0 +1,187 @@
+{
+ "names": [
+  "Apple",
+  "Cucumber",
+  "Orange",
+  "Raspberry",
+  "Blackberry"
+ ],
+ "class_varieties": {
+  "Apple": [
+   "Apple 10",
+   "Apple 11",
+   "Apple 12",
+   "Apple 13",
+   "Apple 14",
+   "Apple 17",
+   "Apple 18",
+   "Apple 19",
+   "Apple 20",
+   "Apple 21",
+   "Apple 22",
+   "Apple 23",
+   "Apple 5",
+   "Apple 6",
+   "Apple 7",
+   "Apple 8",
+   "Apple 9",
+   "Apple Braeburn 1",
+   "Apple Red Yellow 2"
+  ],
+  "Cucumber": [
+   "Cucumber 1",
+   "Cucumber 10",
+   "Cucumber 11",
+   "Cucumber 3",
+   "Cucumber 4",
+   "Cucumber 5",
+   "Cucumber 6",
+   "Cucumber 7",
+   "Cucumber 8",
+   "Cucumber 9"
+  ],
+  "Orange": [
+   "Orange 2",
+   "Orange 3",
+   "Orange 4",
+   "Orange 5"
+  ],
+  "Raspberry": [
+   "Raspberry 2",
+   "Raspberry 3",
+   "Raspberry 4",
+   "Raspberry 5",
+   "Raspberry 6"
+  ],
+  "Blackberry": [
+   "Blackberry 1",
+   "Blackberry 2",
+   "Blackberry 3",
+   "Blackberry 4",
+   "Blackberry 5"
+  ]
+ },
+ "split_unit": "variety",
+ "raw_counts": {
+  "Apple": 5836,
+  "Cucumber": 2879,
+  "Orange": 1261,
+  "Raspberry": 1478,
+  "Blackberry": 1506
+ },
+ "n_used": 2140,
+ "orig_w": [
+  106,
+  889,
+  309.60841121495326
+ ],
+ "orig_h": [
+  100,
+  1068,
+  397.9191588785047
+ ],
+ "n_features": 1812,
+ "n_pca": 344,
+ "split": [
+  1500,
+  320,
+  320
+ ],
+ "quota": {
+  "train": 300,
+  "val": 64,
+  "test": 64
+ },
+ "n_varieties_total": {
+  "Apple": 19,
+  "Cucumber": 10,
+  "Orange": 4,
+  "Raspberry": 5,
+  "Blackberry": 5
+ },
+ "assignment": {
+  "Apple": {
+   "test": [
+    "Apple 10",
+    "Apple 17",
+    "Apple 23"
+   ],
+   "val": [
+    "Apple 11",
+    "Apple 20",
+    "Apple 9"
+   ],
+   "train": [
+    "Apple 13",
+    "Apple 6",
+    "Apple 8",
+    "Apple Braeburn 1",
+    "Apple 12",
+    "Apple 21",
+    "Apple Red Yellow 2",
+    "Apple 14",
+    "Apple 5",
+    "Apple 19",
+    "Apple 22",
+    "Apple 7",
+    "Apple 18"
+   ]
+  },
+  "Cucumber": {
+   "test": [
+    "Cucumber 4",
+    "Cucumber 8"
+   ],
+   "val": [
+    "Cucumber 9",
+    "Cucumber 6"
+   ],
+   "train": [
+    "Cucumber 10",
+    "Cucumber 5",
+    "Cucumber 11",
+    "Cucumber 1",
+    "Cucumber 7",
+    "Cucumber 3"
+   ]
+  },
+  "Orange": {
+   "test": [
+    "Orange 4"
+   ],
+   "val": [
+    "Orange 3"
+   ],
+   "train": [
+    "Orange 2",
+    "Orange 5"
+   ]
+  },
+  "Raspberry": {
+   "test": [
+    "Raspberry 6"
+   ],
+   "val": [
+    "Raspberry 5"
+   ],
+   "train": [
+    "Raspberry 3",
+    "Raspberry 4",
+    "Raspberry 2"
+   ]
+  },
+  "Blackberry": {
+   "test": [
+    "Blackberry 3"
+   ],
+   "val": [
+    "Blackberry 2"
+   ],
+   "train": [
+    "Blackberry 1",
+    "Blackberry 4",
+    "Blackberry 5"
+   ]
+  }
+ }
+}

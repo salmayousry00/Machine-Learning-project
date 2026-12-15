@@ -1,0 +1,65 @@
+{
+  "selected_feature_set": "HOG + Color + PCA",
+  "results": {
+    "Raw pixels + PCA": {
+      "data_key": "X_raw",
+      "use_pca": true,
+      "dimension": 136,
+      "best_C": 1.0,
+      "best_validation_accuracy": 0.90625,
+      "validation_accuracy_by_C": {
+        "0.001": 0.90625,
+        "0.01": 0.903125,
+        "0.1": 0.90625,
+        "1": 0.90625,
+        "10": 0.903125,
+        "100": 0.903125
+      }
+    },
+    "Color histogram": {
+      "data_key": "X_col",
+      "use_pca": false,
+      "dimension": 48,
+      "best_C": 0.01,
+      "best_validation_accuracy": 0.909375,
+      "validation_accuracy_by_C": {
+        "0.001": 0.875,
+        "0.01": 0.909375,
+        "0.1": 0.615625,
+        "1": 0.4875,
+        "10": 0.453125,
+        "100": 0.6
+      }
+    },
+    "HOG + PCA": {
+      "data_key": "X_hog",
+      "use_pca": true,
+      "dimension": 343,
+      "best_C": 100.0,
+      "best_validation_accuracy": 0.746875,
+      "validation_accuracy_by_C": {
+        "0.001": 0.690625,
+        "0.01": 0.715625,
+        "0.1": 0.725,
+        "1": 0.734375,
+        "10": 0.740625,
+        "100": 0.746875
+      }
+    },
+    "HOG + Color + PCA": {
+      "data_key": "X_final",
+      "use_pca": true,
+      "dimension": 344,
+      "best_C": 100.0,
+      "best_validation_accuracy": 0.91875,
+      "validation_accuracy_by_C": {
+        "0.001": 0.79375,
+        "0.01": 0.840625,
+        "0.1": 0.859375,
+        "1": 0.88125,
+        "10": 0.903125,
+        "100": 0.91875
+      }
+    }
+  }
+}
