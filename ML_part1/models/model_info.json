@@ -1,0 +1,15 @@
+{
+    "dataset": "StudentPerformanceFactors.csv",
+    "target": "Exam_Score",
+    "random_state": 42,
+    "train_rows": 4624,
+    "validation_rows": 991,
+    "test_rows": 992,
+    "features_after_encoding": 20,
+    "best_model_by_validation_rmse": "Linear Regression",
+    "best_validation_rmse": 1.6394438869888903,
+    "scikit_learn_version": "1.10.0",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.5.5",
+    "joblib_version": "1.6.0"
+}
